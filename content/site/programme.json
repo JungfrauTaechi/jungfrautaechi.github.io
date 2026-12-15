@@ -40,7 +40,8 @@
     "startDate": "2027-05-05",
     "endDate": "2027-05-15",
     "date": "5.–15. Mai 2027",
-    "text": "Grindelwald / Interlaken. Helferinnen und Helfer können sich bei Daniel «Lupo» Lüpold melden."
+    "text": "Grindelwald / Interlaken. Helferinnen und Helfer können sich bei Daniel «Lupo» Lüpold melden.",
+    "contactEmail": "pwc2027 [at] luepold.be"
   },
   {
     "title": "Hike & Fly",
@@ -76,6 +77,13 @@
     "endDate": "2027-09-05",
     "date": "1.–5. September 2027",
     "text": "Informationen zum Ausflug und zur Anmeldung folgen."
+  },
+  {
+    "title": "Hike & Fly",
+    "startDate": "2027-09-03",
+    "endDate": "2027-09-03",
+    "date": "3. September 2027",
+    "text": "Treffpunkt am neuen Tisch beim Landeplatz Grund. Uhrzeit per WhatsApp."
   },
   {
     "title": "Clubfliegen First – Aspi (Golf)",

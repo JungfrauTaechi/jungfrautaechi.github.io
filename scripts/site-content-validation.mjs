@@ -9,6 +9,7 @@ export function validateSiteContent({ programme, portrait, purposes }) {
     if (!event || !validDate(event.startDate)) errors.push(`${label}: startDate muss ein gültiges Datum (JJJJ-MM-TT) sein`);
     if (event?.endDate && (!validDate(event.endDate) || event.endDate < event.startDate)) errors.push(`${label}: endDate muss am oder nach startDate liegen`);
     for (const key of ['date', 'title', 'text']) if (!text(event?.[key])) errors.push(`${label}: ${key} fehlt`);
+    if (event?.contactEmail != null && event.contactEmail !== '' && (typeof event.contactEmail !== 'string' || !/^[A-Za-z0-9._+-]+ \[at\] [A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+$/.test(event.contactEmail))) errors.push(label + ': contactEmail bitte im Format name [at] beispiel.ch eintragen');
     if (event?.path && (typeof event.path !== 'string' || !/^\/(?!\/)[a-z0-9/-]+$/.test(event.path) || event.path.includes('..'))) errors.push(`${label}: path muss ein interner Seitenpfad sein`);
   });
   if (!Array.isArray(portrait) || !portrait.length || !portrait.every(text)) errors.push('portrait.json: mindestens ein nicht leerer Textabsatz ist erforderlich');
