@@ -215,6 +215,10 @@ content:
         label: Beschreibung
         type: text
         required: true
+      - name: contactEmail
+        label: E-Mail für diesen Anlass (optional)
+        type: string
+        description: "Als name [at] beispiel.ch eintragen, nicht in der Beschreibung. Wird erst beim Anklicken angezeigt."
       - name: path
         label: Link zu einem Beitrag (optional)
         type: string
