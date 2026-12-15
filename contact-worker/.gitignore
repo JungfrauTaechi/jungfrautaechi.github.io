@@ -1,0 +1,4 @@
+wrangler.toml
+wrangler.json
+wrangler.jsonc
+.dev.vars*
